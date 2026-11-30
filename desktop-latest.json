@@ -1,0 +1,18 @@
+{
+  "version": "0.4.0",
+  "publishedAt": "2026-11-29T17:30:39.684Z",
+  "notes": "### 小组协同\n\n- 新增「我的小组」。组长可以投递小组奏折、下发军令和管理小组投递码。\n- 成员可在「批奏折」中按来源筛选并独立批阅。准奏后的奏折归入个人六部。\n- 「全员完成」军令由成员各自销令，逐人进度仅向本组组长展示。「任一人完成」军令接受一次销令，其他设备收到结案后关闭该军令的提醒。\n- 旧版桌面端的本地数据库会在首次启动时迁移并备份。",
+  "assets": {
+    "winSetup": "https://github.com/gakkygakki/archive-assistant-releases/releases/download/desktop-v0.4.0/sansheng-liubu-desktop-Setup-0.4.0.exe",
+    "winPortable": "https://github.com/gakkygakki/archive-assistant-releases/releases/download/desktop-v0.4.0/sansheng-liubu-desktop-Portable-0.4.0.exe",
+    "macArm64": "https://github.com/gakkygakki/archive-assistant-releases/releases/download/desktop-v0.4.0/sansheng-liubu-desktop-0.4.0-arm64.dmg",
+    "macX64": "https://github.com/gakkygakki/archive-assistant-releases/releases/download/desktop-v0.4.0/sansheng-liubu-desktop-0.4.0-x64.dmg"
+  },
+  "sha256": {
+    "winSetup": "592af9a3ae9be4f8f4b3bf923ed6fd06da1854471c3a0e579f09e73e44eb4f84",
+    "winPortable": "f9fd929fd0b6b76c7acedff3d846915522f2c9b72595011a8f2bdca5b15990b0",
+    "macArm64": "c520a64e61c9769200a0a1a0418074ceb9cec99991a78f0614557a267636e4ee",
+    "macX64": "e94ce7f1c21b34844ab293b77e1d931aabe8a26a7475c900dbd40627d45c16a2"
+  },
+  "githubUrl": "https://github.com/gakkygakki/archive-assistant-releases/releases"
+}
