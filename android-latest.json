@@ -1,10 +1,1 @@
-{
-  "version": "3.0.1",
-  "versionCode": 9,
-  "publishedAt": "2026-11-30T03:29:16Z",
-  "notes": "检查更新直接读取 GitHub 上的官方发布清单。",
-  "minSupportedVersionCode": null,
-  "apkUrl": "https://github.com/gakkygakki/archive-assistant-releases/releases/download/android-v3.0.1/archive-assistant-3.0.1-vc9.apk",
-  "sha256": "951cff62c72036c9e706bbc1a31ce11dbf0663edd75e57256aaadbe6cc52b80e",
-  "mirrorUrl": null
-}
+{"version":"3.1.0","versionCode":10,"publishedAt":"2026-12-28T04:41:05Z","notes":"改善奏折跨端同步、断线恢复与冲突核对。按账号分开存储，减少本地读写，增加更新清单验签和下载完整性校验。\n\n请先完成旧版同步并备份重要资料，直接覆盖升级。首次打开会迁移本地数据，请勿清除数据或直接降级。","minSupportedVersionCode":null,"apkUrl":"https://github.com/gakkygakki/archive-assistant-releases/releases/download/android-v3.1.0/archive-assistant-3.1.0-vc10.apk","sha256":"948ae31d18176787cd5588416df0e9880a57b2880e0b78cd140bc2440128deee","mirrorUrl":null,"signed":"ewogICJ2ZXJzaW9uIjogIjMuMS4wIiwKICAidmVyc2lvbkNvZGUiOiAxMCwKICAicHVibGlzaGVkQXQiOiAiMjAyNi0xMi0yOFQwNDo0MTowNVoiLAogICJub3RlcyI6ICLmlLnlloTlpY/mipjot6jnq6/lkIzmraXjgIHmlq3nur/mgaLlpI3kuI7lhrLnqoHmoLjlr7njgILmjInotKblj7fliIblvIDlrZjlgqjvvIzlh4/lsJHmnKzlnLDor7vlhpnvvIzlop7liqDmm7TmlrDmuIXljZXpqoznrb7lkozkuIvovb3lrozmlbTmgKfmoKHpqozjgIJcblxu6K+35YWI5a6M5oiQ5pen54mI5ZCM5q2l5bm25aSH5Lu96YeN6KaB6LWE5paZ77yM55u05o6l6KaG55uW5Y2H57qn44CC6aaW5qyh5omT5byA5Lya6L+B56e75pys5Zyw5pWw5o2u77yM6K+35Yu/5riF6Zmk5pWw5o2u5oiW55u05o6l6ZmN57qn44CCIiwKICAibWluU3VwcG9ydGVkVmVyc2lvbkNvZGUiOiBudWxsLAogICJhcGtVcmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dha2t5Z2Fra2kvYXJjaGl2ZS1hc3Npc3RhbnQtcmVsZWFzZXMvcmVsZWFzZXMvZG93bmxvYWQvYW5kcm9pZC12My4xLjAvYXJjaGl2ZS1hc3Npc3RhbnQtMy4xLjAtdmMxMC5hcGsiLAogICJzaGEyNTYiOiAiOTQ4YWUzMWQxODE3Njc4N2NkNTU4ODQxNmRmMGU5ODgwYTU3YjI4ODBlMGI3OGNkMTQwYmMyNDQwMTI4ZGVlZSIsCiAgIm1pcnJvclVybCI6IG51bGwKfQ0K","signature":"hXssx8ErSDeVSEwTaq247ImvMv+zsCR5PwsKqC+yIeEYDGJ+xemepuNwMRHI6oZcx7cKhC+9BTobTwhPVUhDgzki6l3P05uBb2R8rQWQb16MkT3bb3AQzJDU9hwmGHp/x5NNZtc+N42OAgpAPGiEDCFoE+5tl4r8jwfukMZrnt92s6iOMBHrTGyFv5N5rrlCVJyLoFIpgzCdZhX8mlw4cjsNt2eYROrDr7wFmumbShNeXDW26g//DRX1qVqOsLinvrPfLNzrQSoI/ojWbrS8+nHyTDLRgU50e8zmzy2NR9Z1ZnQIEQ2jcVLJIYf/cHDdkcb0ud1kmKvXBFJPe7+qD5jVNZSz7sGtQDfzUzmcqLYuUKwu/ojuQMYQnDyPjvf+W1dPA7wveam5j2cqXVmrohUwpjBuPfDDl5fqTUFIIASxIghXuaUX/aKvVpxKNttykn1PpBpP/uOgRtSqFKxrHPQW1zBKOJtXScNtO9DlwBy7j71LNTjXw3sSOUDvewZ9","keyId":"preview-20261227"}
